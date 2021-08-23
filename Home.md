@@ -6,5 +6,6 @@ Happy Sorting!
 
 ## Getting Started
 ### Compiling and Installing GnuSort
+GnuSort can be compiled and installed on Linux, Windows, or macOS machines.  Please follow this [Compilation and Installation Guide](https://github.com/fjpereny/GnuSort/wiki/Compiling-and-Installing) for detailed information.
 
 ### User Interface
