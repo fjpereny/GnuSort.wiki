@@ -1,4 +1,4 @@
-## Welcome to the GnuSort wiki!
+## Welcome to the GnuSort Wiki!
 
 If you run into any issues, [let us know](https://github.com/fjpereny/GnuSort/issues)!
 
